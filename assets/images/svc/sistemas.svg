@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-hidden="true">
+<rect width="800" height="600" fill="#F4F0E6"/>
+
+<circle cx="652" cy="118" r="66" fill="#D9A441" opacity=".9"/>
+<polygon points="360,270 590,398 360,526 130,398" fill="#0A0F33"/>
+<polygon points="360,216 590,344 360,472 130,344" fill="#1B2AA6"/>
+<polygon points="360,162 590,290 360,418 130,290" fill="#E3E6F8" stroke="#0A0F33" stroke-width="4" stroke-linejoin="round"/><line x1="285.0" y1="256" x2="435.0" y2="256" stroke="#0A0F33" stroke-width="7" stroke-linecap="round" opacity=".82"/><line x1="305.0" y1="282" x2="415.0" y2="282" stroke="#0A0F33" stroke-width="7" stroke-linecap="round" opacity=".82"/><line x1="272.5" y1="308" x2="447.5" y2="308" stroke="#0A0F33" stroke-width="7" stroke-linecap="round" opacity=".82"/>
+<g transform="translate(360 290)">
+  <polygon points="0,-128 230,0 0,128 -230,0" fill="none" stroke="#0A0F33" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<g fill="#E4572E"><circle cx="128" cy="178" r="20"/></g>
+<path d="M90 520 H300" stroke="#0A0F33" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round"/>
+<path d="M560 500 l36 36 m0 -36 l-36 36" stroke="#0A0F33" stroke-width="4" stroke-linecap="round" opacity=".35"/>
+
+</svg>
